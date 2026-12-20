@@ -1,0 +1,1437 @@
+{
+  "gameVersion": "v2.1.8",
+  "policy": "cpbl-hof",
+  "revision": 3,
+  "policyHash": "ba44b4b50cdc709b874bd9f0aa7c4d1d82d370c0a2c2bf3a34230bbe157ee417",
+  "selectorHash": "a0fba05b6ebd563f9f991fc463b7d4f4c02f8391946cff1cd13b13e4b3ba798a",
+  "datasetHash": "b34594eecdf875c35aa2d1622503d6a8146dfc978bfb6229ca1ca81561592cff",
+  "total": 111042,
+  "method": "目前名人堂結果；二刀流首選須退休仍為二刀流。一般大傷少、TJ 危機少、累積薪資高依序比較，完全同分取短種子及文字順序。另列少 TJ 或退休仍守內野的取捨。這是編輯挑選，不是機率估計或策略實驗。",
+  "counts": {
+    "P": {
+      "total": 10512,
+      "hof": 10487
+    },
+    "C": {
+      "total": 21523,
+      "hof": 19286
+    },
+    "IF": {
+      "total": 30024,
+      "hof": 25434
+    },
+    "OF": {
+      "total": 17870,
+      "hof": 15401
+    },
+    "TW": {
+      "total": 31113,
+      "hof": 25597
+    }
+  },
+  "replayed": 15,
+  "picks": [
+    {
+      "seed": "gh283",
+      "pos": "P",
+      "result": {
+        "tier": 0,
+        "legend": true,
+        "league": "CPBL",
+        "top": "CPBL1",
+        "genius": false,
+        "retireAge": 43,
+        "honors": 37,
+        "peak": {
+          "sta": 52,
+          "vel": 69,
+          "ctl": 66,
+          "brk": 60
+        },
+        "abroad": false,
+        "salary": 27258,
+        "injuries": 0,
+        "tj": 1,
+        "finalPosition": "P",
+        "finalDefence": null,
+        "policyChecks": {
+          "school": [
+            {
+              "year": 2028,
+              "age": 18,
+              "stage": "HS",
+              "stageYr": 3,
+              "pos": "P",
+              "title": "高中畢業 · 綜合能力 47 · 人生的第一個路口",
+              "pick": "投入中華職棒選秀"
+            }
+          ],
+          "splits": [],
+          "tj": [
+            {
+              "age": 29,
+              "crisis": 1,
+              "pick": "動 Tommy John 手術"
+            }
+          ],
+          "choices": 269
+        },
+        "decisions": []
+      },
+      "kind": "primary"
+    },
+    {
+      "seed": "ko4ve",
+      "pos": "C",
+      "result": {
+        "tier": 0,
+        "legend": true,
+        "league": "CPBL",
+        "top": "CPBL1",
+        "genius": true,
+        "retireAge": 44,
+        "honors": 156,
+        "peak": {
+          "sta": 78,
+          "con": 78,
+          "pow": 77,
+          "spd": 77,
+          "eye": 77,
+          "rng": 22,
+          "fld": 31,
+          "arm": 26,
+          "cat": 34
+        },
+        "abroad": false,
+        "salary": 94657,
+        "injuries": 0,
+        "tj": 0,
+        "finalPosition": "C",
+        "finalDefence": "DH",
+        "policyChecks": {
+          "school": [
+            {
+              "year": 2028,
+              "age": 18,
+              "stage": "HS",
+              "stageYr": 3,
+              "pos": "C",
+              "title": "高中畢業 · 綜合能力 52 · 人生的第一個路口",
+              "pick": "就讀大學（延長養成）"
+            },
+            {
+              "year": 2030,
+              "age": 20,
+              "stage": "U",
+              "stageYr": 2,
+              "pos": "C",
+              "title": "大二季前 · 升學與職棒的十字路口",
+              "pick": "投入中華職棒選秀"
+            }
+          ],
+          "splits": [],
+          "tj": [],
+          "choices": 261
+        },
+        "decisions": []
+      },
+      "kind": "primary"
+    },
+    {
+      "seed": "i781t",
+      "pos": "IF",
+      "result": {
+        "tier": 0,
+        "legend": true,
+        "league": "CPBL",
+        "top": "CPBL1",
+        "genius": true,
+        "retireAge": 43,
+        "honors": 110,
+        "peak": {
+          "sta": 72,
+          "con": 80,
+          "pow": 72,
+          "spd": 72,
+          "eye": 72,
+          "rng": 54,
+          "fld": 53,
+          "arm": 52
+        },
+        "abroad": false,
+        "salary": 98249,
+        "injuries": 0,
+        "tj": 0,
+        "finalPosition": "IF",
+        "finalDefence": "DH",
+        "policyChecks": {
+          "school": [
+            {
+              "year": 2028,
+              "age": 18,
+              "stage": "HS",
+              "stageYr": 3,
+              "pos": "IF",
+              "title": "高中畢業 · 綜合能力 48 · 人生的第一個路口",
+              "pick": "就讀大學（延長養成）"
+            },
+            {
+              "year": 2030,
+              "age": 20,
+              "stage": "U",
+              "stageYr": 2,
+              "pos": "IF",
+              "title": "大二季前 · 升學與職棒的十字路口",
+              "pick": "留在大學繼續磨練"
+            },
+            {
+              "year": 2031,
+              "age": 21,
+              "stage": "U",
+              "stageYr": 3,
+              "pos": "IF",
+              "title": "大三季前 · 升學與職棒的十字路口",
+              "pick": "留在大學繼續磨練"
+            },
+            {
+              "year": 2032,
+              "age": 22,
+              "stage": "U",
+              "stageYr": 4,
+              "pos": "IF",
+              "title": "大四季前 · 升學與職棒的十字路口",
+              "pick": "投入中華職棒選秀"
+            }
+          ],
+          "splits": [],
+          "tj": [],
+          "choices": 265
+        },
+        "decisions": []
+      },
+      "kind": "primary"
+    },
+    {
+      "seed": "25y9m",
+      "pos": "IF",
+      "result": {
+        "tier": 0,
+        "legend": true,
+        "league": "CPBL",
+        "top": "CPBL1",
+        "genius": true,
+        "retireAge": 42,
+        "honors": 83,
+        "peak": {
+          "sta": 72,
+          "con": 70,
+          "pow": 70,
+          "spd": 71,
+          "eye": 71,
+          "rng": 53,
+          "fld": 53,
+          "arm": 49
+        },
+        "abroad": false,
+        "salary": 52343,
+        "injuries": 0,
+        "tj": 0,
+        "finalPosition": "IF",
+        "finalDefence": "1B",
+        "policyChecks": {
+          "school": [
+            {
+              "year": 2028,
+              "age": 18,
+              "stage": "HS",
+              "stageYr": 3,
+              "pos": "IF",
+              "title": "高中畢業 · 綜合能力 35 · 人生的第一個路口",
+              "pick": "就讀大學（延長養成）"
+            },
+            {
+              "year": 2030,
+              "age": 20,
+              "stage": "U",
+              "stageYr": 2,
+              "pos": "IF",
+              "title": "大二季前 · 升學與職棒的十字路口",
+              "pick": "留在大學繼續磨練"
+            },
+            {
+              "year": 2031,
+              "age": 21,
+              "stage": "U",
+              "stageYr": 3,
+              "pos": "IF",
+              "title": "大三季前 · 升學與職棒的十字路口",
+              "pick": "留在大學繼續磨練"
+            },
+            {
+              "year": 2032,
+              "age": 22,
+              "stage": "U",
+              "stageYr": 4,
+              "pos": "IF",
+              "title": "大四季前 · 升學與職棒的十字路口",
+              "pick": "投入中華職棒選秀"
+            }
+          ],
+          "splits": [],
+          "tj": [],
+          "choices": 253
+        },
+        "decisions": []
+      },
+      "kind": "infield"
+    },
+    {
+      "seed": "i781t",
+      "pos": "OF",
+      "result": {
+        "tier": 0,
+        "legend": true,
+        "league": "CPBL",
+        "top": "CPBL1",
+        "genius": true,
+        "retireAge": 43,
+        "honors": 107,
+        "peak": {
+          "sta": 72,
+          "con": 80,
+          "pow": 72,
+          "spd": 72,
+          "eye": 72,
+          "rng": 53,
+          "fld": 48,
+          "arm": 54
+        },
+        "abroad": false,
+        "salary": 95872,
+        "injuries": 0,
+        "tj": 0,
+        "finalPosition": "OF",
+        "finalDefence": "DH",
+        "policyChecks": {
+          "school": [
+            {
+              "year": 2028,
+              "age": 18,
+              "stage": "HS",
+              "stageYr": 3,
+              "pos": "OF",
+              "title": "高中畢業 · 綜合能力 48 · 人生的第一個路口",
+              "pick": "就讀大學（延長養成）"
+            },
+            {
+              "year": 2030,
+              "age": 20,
+              "stage": "U",
+              "stageYr": 2,
+              "pos": "OF",
+              "title": "大二季前 · 升學與職棒的十字路口",
+              "pick": "留在大學繼續磨練"
+            },
+            {
+              "year": 2031,
+              "age": 21,
+              "stage": "U",
+              "stageYr": 3,
+              "pos": "OF",
+              "title": "大三季前 · 升學與職棒的十字路口",
+              "pick": "留在大學繼續磨練"
+            },
+            {
+              "year": 2032,
+              "age": 22,
+              "stage": "U",
+              "stageYr": 4,
+              "pos": "OF",
+              "title": "大四季前 · 升學與職棒的十字路口",
+              "pick": "投入中華職棒選秀"
+            }
+          ],
+          "splits": [],
+          "tj": [],
+          "choices": 267
+        },
+        "decisions": []
+      },
+      "kind": "primary"
+    },
+    {
+      "seed": "ha14u",
+      "pos": "TW",
+      "result": {
+        "tier": 0,
+        "legend": true,
+        "league": "CPBL",
+        "top": "CPBL1",
+        "genius": true,
+        "retireAge": 43,
+        "honors": 121,
+        "peak": {
+          "sta": 69,
+          "vel": 62,
+          "ctl": 70,
+          "brk": 74,
+          "con": 59,
+          "pow": 66,
+          "spd": 80,
+          "eye": 71
+        },
+        "abroad": false,
+        "salary": 113136,
+        "injuries": 0,
+        "tj": 3,
+        "finalPosition": "TW",
+        "finalDefence": "DH",
+        "policyChecks": {
+          "school": [
+            {
+              "year": 2028,
+              "age": 18,
+              "stage": "HS",
+              "stageYr": 3,
+              "pos": "TW",
+              "title": "高中畢業 · 綜合能力 39 · 人生的第一個路口",
+              "pick": "就讀大學（延長養成）"
+            },
+            {
+              "year": 2030,
+              "age": 20,
+              "stage": "U",
+              "stageYr": 2,
+              "pos": "TW",
+              "title": "大二季前 · 升學與職棒的十字路口",
+              "pick": "留在大學繼續磨練"
+            },
+            {
+              "year": 2031,
+              "age": 21,
+              "stage": "U",
+              "stageYr": 3,
+              "pos": "TW",
+              "title": "大三季前 · 升學與職棒的十字路口",
+              "pick": "留在大學繼續磨練"
+            },
+            {
+              "year": 2032,
+              "age": 22,
+              "stage": "U",
+              "stageYr": 4,
+              "pos": "TW",
+              "title": "大四季前 · 升學與職棒的十字路口",
+              "pick": "留在大學繼續磨練"
+            },
+            {
+              "year": 2032,
+              "age": 22,
+              "stage": "U",
+              "stageYr": 4,
+              "pos": "TW",
+              "title": "大學畢業 · 綜合能力 62",
+              "pick": "投入中華職棒選秀"
+            }
+          ],
+          "splits": [
+            {
+              "age": 23,
+              "pick": "以投為主"
+            },
+            {
+              "age": 24,
+              "pick": "以投為主"
+            },
+            {
+              "age": 25,
+              "pick": "以投為主"
+            },
+            {
+              "age": 26,
+              "pick": "以投為主"
+            },
+            {
+              "age": 27,
+              "pick": "以投為主"
+            },
+            {
+              "age": 28,
+              "pick": "以投為主"
+            },
+            {
+              "age": 30,
+              "pick": "以投為主"
+            },
+            {
+              "age": 31,
+              "pick": "以投為主"
+            },
+            {
+              "age": 32,
+              "pick": "以投為主"
+            },
+            {
+              "age": 33,
+              "pick": "以投為主"
+            },
+            {
+              "age": 34,
+              "pick": "以投為主"
+            },
+            {
+              "age": 35,
+              "pick": "以投為主"
+            },
+            {
+              "age": 36,
+              "pick": "以投為主"
+            },
+            {
+              "age": 37,
+              "pick": "以投為主"
+            },
+            {
+              "age": 38,
+              "pick": "以投為主"
+            },
+            {
+              "age": 39,
+              "pick": "以投為主"
+            },
+            {
+              "age": 40,
+              "pick": "以投為主"
+            },
+            {
+              "age": 41,
+              "pick": "以投為主"
+            },
+            {
+              "age": 42,
+              "pick": "以投為主"
+            },
+            {
+              "age": 43,
+              "pick": "以投為主"
+            }
+          ],
+          "tj": [
+            {
+              "age": 28,
+              "crisis": 1,
+              "pick": "動 Tommy John 手術"
+            },
+            {
+              "age": 34,
+              "crisis": 2,
+              "pick": "打針硬撐，不進手術室"
+            },
+            {
+              "age": 35,
+              "crisis": 3,
+              "pick": "打針硬撐，不進手術室"
+            }
+          ],
+          "choices": 275
+        },
+        "decisions": []
+      },
+      "kind": "primary"
+    },
+    {
+      "seed": "7qbmm",
+      "pos": "TW",
+      "result": {
+        "tier": 0,
+        "legend": false,
+        "league": "CPBL",
+        "top": "CPBL1",
+        "genius": false,
+        "retireAge": 42,
+        "honors": 54,
+        "peak": {
+          "sta": 66,
+          "vel": 48,
+          "ctl": 68,
+          "brk": 63,
+          "con": 56,
+          "pow": 63,
+          "spd": 76,
+          "eye": 69
+        },
+        "abroad": false,
+        "salary": 26764,
+        "injuries": 1,
+        "tj": 2,
+        "finalPosition": "TW",
+        "finalDefence": "DH",
+        "policyChecks": {
+          "school": [
+            {
+              "year": 2028,
+              "age": 18,
+              "stage": "HS",
+              "stageYr": 3,
+              "pos": "TW",
+              "title": "高中畢業 · 綜合能力 37 · 人生的第一個路口",
+              "pick": "就讀大學（延長養成）"
+            },
+            {
+              "year": 2030,
+              "age": 20,
+              "stage": "U",
+              "stageYr": 2,
+              "pos": "TW",
+              "title": "大二季前 · 升學與職棒的十字路口",
+              "pick": "留在大學繼續磨練"
+            },
+            {
+              "year": 2031,
+              "age": 21,
+              "stage": "U",
+              "stageYr": 3,
+              "pos": "TW",
+              "title": "大三季前 · 升學與職棒的十字路口",
+              "pick": "留在大學繼續磨練"
+            },
+            {
+              "year": 2032,
+              "age": 22,
+              "stage": "U",
+              "stageYr": 4,
+              "pos": "TW",
+              "title": "大四季前 · 升學與職棒的十字路口",
+              "pick": "留在大學繼續磨練"
+            },
+            {
+              "year": 2032,
+              "age": 22,
+              "stage": "U",
+              "stageYr": 4,
+              "pos": "TW",
+              "title": "大學畢業 · 綜合能力 52",
+              "pick": "投入中華職棒選秀"
+            }
+          ],
+          "splits": [
+            {
+              "age": 23,
+              "pick": "以投為主"
+            },
+            {
+              "age": 24,
+              "pick": "以投為主"
+            },
+            {
+              "age": 25,
+              "pick": "以投為主"
+            },
+            {
+              "age": 26,
+              "pick": "以投為主"
+            },
+            {
+              "age": 27,
+              "pick": "以投為主"
+            },
+            {
+              "age": 28,
+              "pick": "以投為主"
+            },
+            {
+              "age": 29,
+              "pick": "以投為主"
+            },
+            {
+              "age": 30,
+              "pick": "以投為主"
+            },
+            {
+              "age": 31,
+              "pick": "以投為主"
+            },
+            {
+              "age": 33,
+              "pick": "以投為主"
+            },
+            {
+              "age": 34,
+              "pick": "以投為主"
+            },
+            {
+              "age": 35,
+              "pick": "以投為主"
+            },
+            {
+              "age": 36,
+              "pick": "以投為主"
+            },
+            {
+              "age": 37,
+              "pick": "以投為主"
+            },
+            {
+              "age": 38,
+              "pick": "以投為主"
+            },
+            {
+              "age": 39,
+              "pick": "以投為主"
+            },
+            {
+              "age": 40,
+              "pick": "以投為主"
+            },
+            {
+              "age": 41,
+              "pick": "以投為主"
+            },
+            {
+              "age": 42,
+              "pick": "以投為主"
+            }
+          ],
+          "tj": [
+            {
+              "age": 31,
+              "crisis": 1,
+              "pick": "動 Tommy John 手術"
+            },
+            {
+              "age": 38,
+              "crisis": 2,
+              "pick": "打針硬撐，不進手術室"
+            }
+          ],
+          "choices": 251
+        },
+        "decisions": []
+      },
+      "kind": "fewerTj"
+    }
+  ],
+  "previous": [
+    {
+      "seed": "8qekr",
+      "pos": "C",
+      "result": {
+        "tier": 0,
+        "legend": true,
+        "league": "CPBL",
+        "top": "CPBL1",
+        "genius": true,
+        "retireAge": 44,
+        "honors": 123,
+        "peak": {
+          "sta": 71,
+          "con": 80,
+          "pow": 71,
+          "spd": 71,
+          "eye": 80,
+          "rng": 27,
+          "fld": 21,
+          "arm": 25,
+          "cat": 31
+        },
+        "abroad": false,
+        "salary": 75055,
+        "injuries": 1,
+        "tj": 0,
+        "finalPosition": "C",
+        "finalDefence": "DH",
+        "policyChecks": {
+          "school": [
+            {
+              "year": 2028,
+              "age": 18,
+              "stage": "HS",
+              "stageYr": 3,
+              "pos": "C",
+              "title": "高中畢業 · 綜合能力 48 · 人生的第一個路口",
+              "pick": "就讀大學（延長養成）"
+            },
+            {
+              "year": 2030,
+              "age": 20,
+              "stage": "U",
+              "stageYr": 2,
+              "pos": "C",
+              "title": "大二季前 · 升學與職棒的十字路口",
+              "pick": "投入中華職棒選秀"
+            }
+          ],
+          "splits": [],
+          "tj": [],
+          "choices": 260
+        },
+        "decisions": []
+      }
+    },
+    {
+      "seed": "484st",
+      "pos": "IF",
+      "result": {
+        "tier": 0,
+        "legend": true,
+        "league": "CPBL",
+        "top": "CPBL1",
+        "genius": true,
+        "retireAge": 43,
+        "honors": 114,
+        "peak": {
+          "sta": 73,
+          "con": 80,
+          "pow": 73,
+          "spd": 73,
+          "eye": 73,
+          "rng": 55,
+          "fld": 58,
+          "arm": 49
+        },
+        "abroad": false,
+        "salary": 88390,
+        "injuries": 0,
+        "tj": 0,
+        "finalPosition": "IF",
+        "finalDefence": "DH",
+        "policyChecks": {
+          "school": [
+            {
+              "year": 2028,
+              "age": 18,
+              "stage": "HS",
+              "stageYr": 3,
+              "pos": "IF",
+              "title": "高中畢業 · 綜合能力 39 · 人生的第一個路口",
+              "pick": "就讀大學（延長養成）"
+            },
+            {
+              "year": 2030,
+              "age": 20,
+              "stage": "U",
+              "stageYr": 2,
+              "pos": "IF",
+              "title": "大二季前 · 升學與職棒的十字路口",
+              "pick": "留在大學繼續磨練"
+            },
+            {
+              "year": 2031,
+              "age": 21,
+              "stage": "U",
+              "stageYr": 3,
+              "pos": "IF",
+              "title": "大三季前 · 升學與職棒的十字路口",
+              "pick": "留在大學繼續磨練"
+            },
+            {
+              "year": 2032,
+              "age": 22,
+              "stage": "U",
+              "stageYr": 4,
+              "pos": "IF",
+              "title": "大四季前 · 升學與職棒的十字路口",
+              "pick": "投入中華職棒選秀"
+            }
+          ],
+          "splits": [],
+          "tj": [],
+          "choices": 261
+        },
+        "decisions": []
+      }
+    },
+    {
+      "seed": "avlm7",
+      "pos": "IF",
+      "result": {
+        "tier": 0,
+        "legend": true,
+        "league": "CPBL",
+        "top": "CPBL1",
+        "genius": true,
+        "retireAge": 42,
+        "honors": 86,
+        "peak": {
+          "sta": 68,
+          "con": 69,
+          "pow": 68,
+          "spd": 69,
+          "eye": 74,
+          "rng": 55,
+          "fld": 49,
+          "arm": 50
+        },
+        "abroad": false,
+        "salary": 59391,
+        "injuries": 2,
+        "tj": 0,
+        "finalPosition": "IF",
+        "finalDefence": "DH",
+        "policyChecks": {
+          "school": [
+            {
+              "year": 2028,
+              "age": 18,
+              "stage": "HS",
+              "stageYr": 3,
+              "pos": "IF",
+              "title": "高中畢業 · 綜合能力 37 · 人生的第一個路口",
+              "pick": "就讀大學（延長養成）"
+            },
+            {
+              "year": 2030,
+              "age": 20,
+              "stage": "U",
+              "stageYr": 2,
+              "pos": "IF",
+              "title": "大二季前 · 升學與職棒的十字路口",
+              "pick": "留在大學繼續磨練"
+            },
+            {
+              "year": 2031,
+              "age": 21,
+              "stage": "U",
+              "stageYr": 3,
+              "pos": "IF",
+              "title": "大三季前 · 升學與職棒的十字路口",
+              "pick": "留在大學繼續磨練"
+            },
+            {
+              "year": 2032,
+              "age": 22,
+              "stage": "U",
+              "stageYr": 4,
+              "pos": "IF",
+              "title": "大四季前 · 升學與職棒的十字路口",
+              "pick": "投入中華職棒選秀"
+            }
+          ],
+          "splits": [],
+          "tj": [],
+          "choices": 252
+        },
+        "decisions": []
+      }
+    },
+    {
+      "seed": "hjfdh",
+      "pos": "OF",
+      "result": {
+        "tier": 0,
+        "legend": true,
+        "league": "CPBL",
+        "top": "CPBL1",
+        "genius": true,
+        "retireAge": 42,
+        "honors": 110,
+        "peak": {
+          "sta": 73,
+          "con": 80,
+          "pow": 73,
+          "spd": 73,
+          "eye": 73,
+          "rng": 49,
+          "fld": 57,
+          "arm": 51
+        },
+        "abroad": false,
+        "salary": 77639,
+        "injuries": 1,
+        "tj": 0,
+        "finalPosition": "OF",
+        "finalDefence": "DH",
+        "policyChecks": {
+          "school": [
+            {
+              "year": 2028,
+              "age": 18,
+              "stage": "HS",
+              "stageYr": 3,
+              "pos": "OF",
+              "title": "高中畢業 · 綜合能力 35 · 人生的第一個路口",
+              "pick": "就讀大學（延長養成）"
+            },
+            {
+              "year": 2030,
+              "age": 20,
+              "stage": "U",
+              "stageYr": 2,
+              "pos": "OF",
+              "title": "大二季前 · 升學與職棒的十字路口",
+              "pick": "留在大學繼續磨練"
+            },
+            {
+              "year": 2031,
+              "age": 21,
+              "stage": "U",
+              "stageYr": 3,
+              "pos": "OF",
+              "title": "大三季前 · 升學與職棒的十字路口",
+              "pick": "留在大學繼續磨練"
+            },
+            {
+              "year": 2032,
+              "age": 22,
+              "stage": "U",
+              "stageYr": 4,
+              "pos": "OF",
+              "title": "大四季前 · 升學與職棒的十字路口",
+              "pick": "投入中華職棒選秀"
+            }
+          ],
+          "splits": [],
+          "tj": [],
+          "choices": 237
+        },
+        "decisions": []
+      }
+    },
+    {
+      "seed": "alzsm",
+      "pos": "P",
+      "result": {
+        "tier": 0,
+        "legend": true,
+        "league": "CPBL",
+        "top": "CPBL1",
+        "genius": true,
+        "retireAge": 45,
+        "honors": 69,
+        "peak": {
+          "sta": 64,
+          "vel": 75,
+          "ctl": 67,
+          "brk": 63
+        },
+        "abroad": false,
+        "salary": 48269,
+        "injuries": 2,
+        "tj": 3,
+        "finalPosition": "P",
+        "finalDefence": null,
+        "policyChecks": {
+          "school": [
+            {
+              "year": 2028,
+              "age": 18,
+              "stage": "HS",
+              "stageYr": 3,
+              "pos": "P",
+              "title": "高中畢業 · 綜合能力 53 · 人生的第一個路口",
+              "pick": "投入中華職棒選秀"
+            }
+          ],
+          "splits": [],
+          "tj": [
+            {
+              "age": 28,
+              "crisis": 1,
+              "pick": "動 Tommy John 手術"
+            },
+            {
+              "age": 36,
+              "crisis": 2,
+              "pick": "打針硬撐，不進手術室"
+            },
+            {
+              "age": 39,
+              "crisis": 3,
+              "pick": "打針硬撐，不進手術室"
+            }
+          ],
+          "choices": 298
+        },
+        "decisions": []
+      }
+    },
+    {
+      "seed": "bxu75",
+      "pos": "P",
+      "result": {
+        "tier": 0,
+        "legend": true,
+        "league": "CPBL",
+        "top": "CPBL1",
+        "genius": true,
+        "retireAge": 44,
+        "honors": 101,
+        "peak": {
+          "sta": 70,
+          "vel": 80,
+          "ctl": 68,
+          "brk": 71
+        },
+        "abroad": false,
+        "salary": 59046,
+        "injuries": 0,
+        "tj": 4,
+        "finalPosition": "P",
+        "finalDefence": null,
+        "policyChecks": {
+          "school": [
+            {
+              "year": 2028,
+              "age": 18,
+              "stage": "HS",
+              "stageYr": 3,
+              "pos": "P",
+              "title": "高中畢業 · 綜合能力 55 · 人生的第一個路口",
+              "pick": "投入中華職棒選秀"
+            }
+          ],
+          "splits": [],
+          "tj": [
+            {
+              "age": 27,
+              "crisis": 1,
+              "pick": "動 Tommy John 手術"
+            },
+            {
+              "age": 34,
+              "crisis": 2,
+              "pick": "打針硬撐，不進手術室"
+            },
+            {
+              "age": 37,
+              "crisis": 3,
+              "pick": "打針硬撐，不進手術室"
+            },
+            {
+              "age": 40,
+              "crisis": 4,
+              "pick": "打針硬撐，不進手術室"
+            }
+          ],
+          "choices": 266
+        },
+        "decisions": []
+      }
+    },
+    {
+      "seed": "7p707",
+      "pos": "TW",
+      "result": {
+        "tier": 0,
+        "legend": true,
+        "league": "CPBL",
+        "top": "CPBL1",
+        "genius": false,
+        "retireAge": 43,
+        "honors": 99,
+        "peak": {
+          "sta": 63,
+          "vel": 57,
+          "ctl": 62,
+          "brk": 72,
+          "con": 64,
+          "pow": 78,
+          "spd": 70,
+          "eye": 58
+        },
+        "abroad": false,
+        "salary": 69259,
+        "injuries": 0,
+        "tj": 3,
+        "finalPosition": "P",
+        "finalDefence": null,
+        "policyChecks": {
+          "school": [
+            {
+              "year": 2028,
+              "age": 18,
+              "stage": "HS",
+              "stageYr": 3,
+              "pos": "TW",
+              "title": "高中畢業 · 綜合能力 37 · 人生的第一個路口",
+              "pick": "就讀大學（延長養成）"
+            },
+            {
+              "year": 2030,
+              "age": 20,
+              "stage": "U",
+              "stageYr": 2,
+              "pos": "TW",
+              "title": "大二季前 · 升學與職棒的十字路口",
+              "pick": "留在大學繼續磨練"
+            },
+            {
+              "year": 2031,
+              "age": 21,
+              "stage": "U",
+              "stageYr": 3,
+              "pos": "TW",
+              "title": "大三季前 · 升學與職棒的十字路口",
+              "pick": "留在大學繼續磨練"
+            },
+            {
+              "year": 2032,
+              "age": 22,
+              "stage": "U",
+              "stageYr": 4,
+              "pos": "TW",
+              "title": "大四季前 · 升學與職棒的十字路口",
+              "pick": "留在大學繼續磨練"
+            },
+            {
+              "year": 2032,
+              "age": 22,
+              "stage": "U",
+              "stageYr": 4,
+              "pos": "TW",
+              "title": "大學畢業 · 綜合能力 52",
+              "pick": "投入中華職棒選秀"
+            }
+          ],
+          "splits": [
+            {
+              "age": 23,
+              "pick": "以投為主"
+            },
+            {
+              "age": 24,
+              "pick": "以投為主"
+            },
+            {
+              "age": 25,
+              "pick": "以投為主"
+            },
+            {
+              "age": 26,
+              "pick": "以投為主"
+            },
+            {
+              "age": 27,
+              "pick": "以投為主"
+            },
+            {
+              "age": 28,
+              "pick": "以投為主"
+            },
+            {
+              "age": 29,
+              "pick": "以投為主"
+            },
+            {
+              "age": 31,
+              "pick": "以投為主"
+            },
+            {
+              "age": 32,
+              "pick": "以投為主"
+            },
+            {
+              "age": 33,
+              "pick": "以投為主"
+            },
+            {
+              "age": 34,
+              "pick": "以投為主"
+            },
+            {
+              "age": 35,
+              "pick": "以投為主"
+            },
+            {
+              "age": 36,
+              "pick": "以投為主"
+            },
+            {
+              "age": 37,
+              "pick": "以投為主"
+            },
+            {
+              "age": 38,
+              "pick": "以投為主"
+            },
+            {
+              "age": 39,
+              "pick": "以投為主"
+            },
+            {
+              "age": 40,
+              "pick": "以投為主"
+            }
+          ],
+          "tj": [
+            {
+              "age": 29,
+              "crisis": 1,
+              "pick": "動 Tommy John 手術"
+            },
+            {
+              "age": 35,
+              "crisis": 2,
+              "pick": "打針硬撐，不進手術室"
+            },
+            {
+              "age": 37,
+              "crisis": 3,
+              "pick": "打針硬撐，不進手術室"
+            }
+          ],
+          "choices": 262
+        },
+        "decisions": []
+      }
+    },
+    {
+      "seed": "kcxep",
+      "pos": "TW",
+      "result": {
+        "tier": 0,
+        "legend": false,
+        "league": "CPBL",
+        "top": "CPBL1",
+        "genius": true,
+        "retireAge": 43,
+        "honors": 85,
+        "peak": {
+          "sta": 64,
+          "vel": 61,
+          "ctl": 75,
+          "brk": 56,
+          "con": 66,
+          "pow": 65,
+          "spd": 71,
+          "eye": 78
+        },
+        "abroad": false,
+        "salary": 39552,
+        "injuries": 2,
+        "tj": 2,
+        "finalPosition": "OF",
+        "finalDefence": "DH",
+        "policyChecks": {
+          "school": [
+            {
+              "year": 2028,
+              "age": 18,
+              "stage": "HS",
+              "stageYr": 3,
+              "pos": "TW",
+              "title": "高中畢業 · 綜合能力 42 · 人生的第一個路口",
+              "pick": "就讀大學（延長養成）"
+            },
+            {
+              "year": 2030,
+              "age": 20,
+              "stage": "U",
+              "stageYr": 2,
+              "pos": "TW",
+              "title": "大二季前 · 升學與職棒的十字路口",
+              "pick": "留在大學繼續磨練"
+            },
+            {
+              "year": 2031,
+              "age": 21,
+              "stage": "U",
+              "stageYr": 3,
+              "pos": "TW",
+              "title": "大三季前 · 升學與職棒的十字路口",
+              "pick": "留在大學繼續磨練"
+            },
+            {
+              "year": 2032,
+              "age": 22,
+              "stage": "U",
+              "stageYr": 4,
+              "pos": "TW",
+              "title": "大四季前 · 升學與職棒的十字路口",
+              "pick": "留在大學繼續磨練"
+            },
+            {
+              "year": 2032,
+              "age": 22,
+              "stage": "U",
+              "stageYr": 4,
+              "pos": "TW",
+              "title": "大學畢業 · 綜合能力 63",
+              "pick": "投入中華職棒選秀"
+            }
+          ],
+          "splits": [
+            {
+              "age": 23,
+              "pick": "以投為主"
+            },
+            {
+              "age": 24,
+              "pick": "以投為主"
+            },
+            {
+              "age": 25,
+              "pick": "以投為主"
+            },
+            {
+              "age": 26,
+              "pick": "以投為主"
+            },
+            {
+              "age": 27,
+              "pick": "以投為主"
+            },
+            {
+              "age": 28,
+              "pick": "以投為主"
+            },
+            {
+              "age": 29,
+              "pick": "以投為主"
+            },
+            {
+              "age": 30,
+              "pick": "以投為主"
+            },
+            {
+              "age": 32,
+              "pick": "以投為主"
+            },
+            {
+              "age": 33,
+              "pick": "以投為主"
+            },
+            {
+              "age": 34,
+              "pick": "以投為主"
+            },
+            {
+              "age": 35,
+              "pick": "以投為主"
+            },
+            {
+              "age": 36,
+              "pick": "以投為主"
+            },
+            {
+              "age": 37,
+              "pick": "以投為主"
+            },
+            {
+              "age": 39,
+              "pick": "以投為主"
+            },
+            {
+              "age": 40,
+              "pick": "以投為主"
+            }
+          ],
+          "tj": [
+            {
+              "age": 30,
+              "crisis": 1,
+              "pick": "動 Tommy John 手術"
+            },
+            {
+              "age": 37,
+              "crisis": 2,
+              "pick": "打針硬撐，不進手術室"
+            }
+          ],
+          "choices": 253
+        },
+        "decisions": []
+      }
+    }
+  ]
+}
